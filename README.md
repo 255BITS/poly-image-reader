@@ -13,11 +13,9 @@ Camera or media library upload is supported.
 Usage
 ===========
 
-Requires jquery.  Try to use a new version.
+Load jQuery before `poly-image-reader.js`. The included `example.html` shows the script order and a pinned jQuery release.
 
-### Installing via CDN ###
-
-or alternatively download the .coffee file and compile it yourself.
+To rebuild the browser script from source, run `npx --package=coffee-script@1.12.7 -- coffee --compile poly-image-reader.coffee` from the repository root.
 
 ### Using ###
 
