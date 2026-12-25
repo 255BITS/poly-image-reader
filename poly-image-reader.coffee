@@ -6,11 +6,11 @@ loadFile = (file, callback) ->
 
 # Binds drag/drop functionality to the passed in div
 setUpListener = ($div, callback) ->
-  $div.bind "dragover", (evt) ->
+  $div.on "dragover", (evt) ->
     evt.stopPropagation()
     evt.preventDefault()
     
-  $div.bind "drop", (evt) ->
+  $div.on "drop", (evt) ->
     evt.stopPropagation()
     evt.preventDefault()
 

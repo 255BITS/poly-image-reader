@@ -15,7 +15,7 @@ Usage
 
 Load jQuery before `poly-image-reader.js`. The included `example.html` shows the script order and a pinned jQuery release.
 
-To rebuild the browser script from source, run `npx --package=coffee-script@1.12.7 -- coffee --compile poly-image-reader.coffee` from the repository root.
+To rebuild the browser script from source, run `npx --package=coffeescript@2.7.1 -- coffee --compile poly-image-reader.coffee` from the repository root.
 
 ### Using ###
 
